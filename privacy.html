@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tray privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="muted">Last updated 28 November 2026</p>
+
+  <p>Tray is a personal capture app. This policy explains what Tray accesses when you connect an account, what it stores and how to remove it.</p>
+
+  <h2>What Tray accesses</h2>
+  <ul>
+    <li><strong>Gmail</strong>, only if you connect it. Tray reads the threads in your inbox and changes their labels so that marking an item done in Tray archives it in Gmail, and reopening it moves it back to your inbox. Tray never sends email and never permanently deletes email.</li>
+    <li><strong>GitHub</strong>, only if you add a token. Tray reads your notifications and marks them done when you finish them in Tray.</li>
+  </ul>
+
+  <h2>What Tray stores</h2>
+  <p>For each email thread or GitHub notification: the sender, the subject, a short excerpt (the preview Gmail itself shows, about 200 characters), when it arrived, a link back to it, and the label Tray gives it. Full message bodies and attachments are not stored.</p>
+  <p>Access tokens are kept in encrypted storage on the server and are never sent to the app.</p>
+  <p>Data is stored with Supabase in Sydney, Australia, and is visible only to your own account.</p>
+
+  <h2>How it is used</h2>
+  <p>Only to show you your own items and keep them in step with the source. Tray does not sell your data, share it with third parties, use it for advertising, or use it to train AI models. Items are sorted by fixed rules; no email content is sent to an AI service. This policy will be updated before that changes.</p>
+
+  <h2>Google API Services</h2>
+  <p>Tray's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Removing your data</h2>
+  <ul>
+    <li>Disconnect an account in Tray's Settings to delete its stored token. Synced items are kept until you delete them.</li>
+    <li>Revoke Tray's access to Google at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, or delete the GitHub token in your GitHub settings.</li>
+    <li>To have all of your Tray data deleted, use the contact below.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="https://github.com/brian2w/tray-site/issues">open an issue on GitHub</a>.</p>
+
+  <footer><a href="./">Tray</a> · Generated with AI assistance.</footer>
+</main>
+</body>
+</html>
